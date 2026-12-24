@@ -1,0 +1,15 @@
+ *{margin: 0;  padding: 0;}
+header{ background-color: aquamarine;  width: 100% ; height: 100px; padding: 20px 20px 0px 20px; display: flex; justify-content:space-between;}
+nav{ display: none; gap: 2rem; }
+nav a{ text-decoration: none; text-transform: uppercase;}
+
+:root{ --background-color: blueviolet;}
+
+@media (max-width:300px){
+    nav{ display: none;}
+    .toggle:checked ~ nav{ display: inline-block;}
+    .toggle2:checked ~ nav{ display: none;}
+
+    body{ background-color: var(--background-color);}
+}
+
